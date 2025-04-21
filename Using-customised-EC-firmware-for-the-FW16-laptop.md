@@ -1,5 +1,7 @@
 This page will contain instructions for how to experiment with you own EC source code on the FW16 laptop.
 
+Note: These instructions are work in progress. They are still TODO and not yet complete.
+
 All the areas covered are done on the Linux operating system. Not Windows.
 The areas covered:
 # 1) download, compile and install a safe EC firmware flash program
