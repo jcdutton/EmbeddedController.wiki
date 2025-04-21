@@ -4,7 +4,7 @@ All the areas covered are done on the Linux operating system. Not Windows.
 The areas covered:
 # 1) download, compile and install a safe EC firmware flash program
 There are 2 areas of the EC firmware flash referred to as RO and RW.
-The default, fallback area in the RO area. If you power off the laptop, remove the PSU for 2 minutes, the laptop will boot up from the RO area. One can used the "ectool sysjump rw" to get it to switch to the RW area.
+The default, fallback area in the RO area. If you power off the laptop, remove the PSU for 2 minutes, the laptop will boot up from the RO area. One can use the "ectool sysjump rw" to get it to switch to the RW area.
 Any bug or fault with the RW area will make the firmware automatically fallback to the RO area.
 Note: although it is called the "RO area", it is easy to overwrite it.
 The concept behind the "safe" EC firmware flash program is that it only ever writes to the RW area.
