@@ -16,8 +16,9 @@ Start by downloading the source code from github:
 
 the "ectool" will now be in ...  ectool/build/src/ectool
 
-to make it easy to use, copy it to /usr/local/bin
-`cp ./src/ectool /usr/sbin/bin`
+to make it easy to use, copy it to /usr/sbin
+
+`cp ./src/ectool /usr/sbin`
 
 To test "ectool"
 
