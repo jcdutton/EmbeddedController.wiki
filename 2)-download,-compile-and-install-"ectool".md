@@ -5,9 +5,13 @@ Start by downloading the source code from github:
 `git clone https://github.com/jcdutton/ectool.git`
 
 `cd ectool`
+
 `mkdir build`
+
 `cd build`
+
 `cmake ..`
+
 `make`
 
 the "ectool" will now be in ...  ectool/build/src/ectool
