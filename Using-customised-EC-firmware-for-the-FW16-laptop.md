@@ -15,6 +15,9 @@ Also, a very important first step is taking a backup for your current EC firmwar
 # 2) download, compile and install "ectool"
 This is a tool that helps examine the EC firmware while it is running.
 It is a command line Linux tool.
+
+https://github.com/jcdutton/EmbeddedController/wiki/ectool
+
 # 3) download, compile and install the "EmbeddedFirmware"
 This step involves pulling in parts for about 5 different repos.
 This is the actual EC source code for the EC firmware. This is the bit you might be editing to experiment with.
