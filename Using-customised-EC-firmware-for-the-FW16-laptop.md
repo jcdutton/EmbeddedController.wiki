@@ -21,3 +21,6 @@ https://github.com/jcdutton/EmbeddedController/wiki/ectool
 # 3) download, compile and install the "EmbeddedFirmware"
 This step involves pulling in parts for about 5 different repos.
 This is the actual EC source code for the EC firmware. This is the bit you might be editing to experiment with.
+
+https://github.com/jcdutton/EmbeddedController/wiki/EC-firmware
+
