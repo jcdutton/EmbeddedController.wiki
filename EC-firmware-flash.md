@@ -14,6 +14,12 @@ The high level summery steps to do are:
 
 STILL TODO...
 # 1) Compile the edk2 package
+start the command line and cd to a folder you wish to start from.
+
+git clone https://github.com/jcdutton/FW-firmwware-tools.git
+
+You can then read the README.ec-flash.md file with: grip -b README.ec-flash.md pandoc -o README.ec-flash.html README.chromium.md or just view it in a text editor.
+It contains the instructions for steps 2 to 8 below
 
 # 2) copy the appropriate files to your EFI boot location.
 
