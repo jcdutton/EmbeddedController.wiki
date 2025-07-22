@@ -14,6 +14,9 @@ The high level summery steps to do are:
 
 STILL TODO...
 # 1) Compile the edk2 package
+You can optionally build ectool.efi by installing the following additional packages. However, an already compiled version is in the ectool.efi/ectool folder of the [FW-firmware-tools repo](https://github.com/jcdutton/FW-firmware-tools), so this step is unnecessary.
+On fedora, you might need "sudo dnf install libuuid-devel nasm"
+
 start the command line and cd to a folder you wish to start from.
 
 git clone https://github.com/jcdutton/FW-firmwware-tools.git
