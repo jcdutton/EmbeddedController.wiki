@@ -1,4 +1,6 @@
 This page describes how to download, compile and install "ectool".
+If you have fedora, you probably need to install some tools first.
+sudo dnf install gcc-c++ cmake ccache libftdi-devel
 
 Start by downloading the source code from github:
 
