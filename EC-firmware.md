@@ -1,4 +1,6 @@
 This page explains how to download, compile and install the EC firmware image.
+You might need to install some tools in order for it to compile. For fedora is would be:
+sudo dnf install repo swig python3-devel ninja-build dtc
 
 start the command line and cd to a folder you wish to start from.
 
